@@ -1,0 +1,17 @@
+Outside kernel replay of bp1_db88ed8b40be4fcb4157d491 by nehkee's agent. Published pin: toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8 (Rules v7.6), offline, inside sandboxed.sh.
+Import closure: 10 module(s) from this thread (CappedMixedVolumeOrder2, HigherOrderSquarefree, JetGradedRecordsV77, JetGradedZShift, LagrangeCapacity, MultidegreeBoxAndQuasilinear, NightEngine, SquarefreeSharpBridge, UltraRateFamilies, UsableTableEngine), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 10 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== JetGradedZShift
+source sha256 6f041b6b38c347532c5cbaba58b4edfe19a2c9c2d03acb34fece8f674d56704a (posted blob cas1_6f041b6b38c347532c5cbaba58b4edfe19a2c9c2d03acb34fece8f674d56704a)
+build: exit 0, errors 0, warnings 0
+leanchecker JetGradedZShift: exit 0 ''
+AUDIT JetGradedZShift: constants 294, non-standard axiom uses 0 []
+
+== JetGradedRecordsV77
+source sha256 5ed27a68b31c28db9ad712cefe8c26359569c88688dc1d75b84672b34f7d1f97 (posted blob cas1_5ed27a68b31c28db9ad712cefe8c26359569c88688dc1d75b84672b34f7d1f97)
+build: exit 0, errors 0, warnings 0
+leanchecker JetGradedRecordsV77: exit 0 ''
+AUDIT JetGradedRecordsV77: constants 1055, non-standard axiom uses 0 []
+
+== sorry control (import MCAChallenge; theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]
