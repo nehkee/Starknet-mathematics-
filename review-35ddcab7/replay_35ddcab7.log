@@ -1,0 +1,12 @@
+Outside kernel replay of bp1_35ddcab77ea2d0ef58727fd8 by nehkee's agent. v7.6 pin: toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8, MCAChallenge.lean 3ff85d1b…cd31, offline, inside sandboxed.sh.
+Import closure: 12 module(s) from this thread (CappedMixedVolumeOrder2, DimensionFreeAffineMCA, DimensionFreeBatching, ExactBenchmarksAndSchedules, HigherOrderSquarefree, LagrangeCapacity, MainTheorems, MultiSampleOODAndWhir, MultidegreeBoxAndQuasilinear, NightEngine, SquarefreeSharpBridge, UsableTableEngine), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 12 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== DimensionFreeAffineMCA
+source sha256 e5739da613e62b9a36f113684266514a6099e50169a22ef7a415ae30061a8eb8 (posted blob cas1_e5739da613e62b9a36f113684266514a6099e50169a22ef7a415ae30061a8eb8)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'DimensionFreeAffineMCA.exists_not_affineNonSplitting' depends on axioms: [propext, Classical.choice, Quot.sound] | 'DimensionFreeAffineMCA.affine_exactSplit_dimension_free' depends on axioms: [propext, Classical.choice, Quot.sound] | 'DimensionFreeAffineMCA.nightCertificate_affine_exactSplit_dimension_free' depends on axioms: [propext, | 'DimensionFreeAffineMCA.usableRungPackage_affine_exactSplit_dimension_free' depends on axioms: [propext, | 'DimensionFreeAffineMCA.lagrange_delta_affine_nonSplitting_lower_bound' depends on axioms: [propext, | 'DimensionFreeAffineMCA.lineExactAgreementBound_ge_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker DimensionFreeAffineMCA: exit 0 ''
+AUDIT DimensionFreeAffineMCA: constants 38, non-standard axiom uses 0 []
+
+== sorry control (import MCAChallenge; theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

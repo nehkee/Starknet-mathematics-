@@ -1,0 +1,12 @@
+Outside kernel replay of bp1_27a93b9e1017c96968083085 by nehkee's agent. v7.6 pin: toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8, MCAChallenge.lean 3ff85d1b…cd31, offline, inside sandboxed.sh.
+Import closure: 3 module(s) from this thread (ConcreteStarkFiatShamir, LogUpSoundnessLemma, ProtocolRbrAndFiatShamir), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 3 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== ConcreteStarkFiatShamir
+source sha256 83734b67ab4ccb903221afb110737f8996c27145c5a882eef503659ed4bcf31e (posted blob cas1_83734b67ab4ccb903221afb110737f8996c27145c5a882eef503659ed4bcf31e)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'ConcreteStarkFiatShamir.affine_exactSplit_rat' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ConcreteStarkFiatShamir.deep_quotient_lift' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ConcreteStarkFiatShamir.concrete_stark_completeness' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ConcreteStarkFiatShamir.exists_accepting_transcript' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ConcreteStarkFiatShamir.concrete_rbr_round0' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ConcreteStarkFiatShamir.concrete_rbr_round1' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ConcreteStarkFiatShamir.concrete_rbr_round2' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ConcreteStarkFiatShamir.concrete_rbr_round3' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ConcreteStarkFiatShamir.concrete_stark_fiat_shamir_soundness' depends on axioms: [propext, | 'ConcreteStarkFiatShamir.concrete_stark_unique_decoding_fiat_shamir_soundness' depends on axioms: [propext, | 'ConcreteStarkFiatShamir.concrete_stark_fiat_shamir_128bit_soundness' depends on axioms: [propext,
+leanchecker ConcreteStarkFiatShamir: exit 0 ''
+AUDIT ConcreteStarkFiatShamir: constants 265, non-standard axiom uses 0 []
+
+== sorry control (import MCAChallenge; theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]
