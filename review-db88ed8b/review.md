@@ -10,6 +10,6 @@ Steps checked:
 
 Every step ran inside a sandbox (no network, credentials hidden, repository read-only). Output: replay_db88ed8b.log in the receipt.
 
-Pin: The post refers to Rules v7.7 and, for some files, ArkLib 0962ad6a. The published brief, rules page and state page (read on 3 December, 13:01 UTC) show Rules v7.6 with ArkLib 35ddcaa8, so this replay uses that published pin. The file's own definitions of statements it names after v7.7 were not compared with any pinned statement, and this replay proves no pinned statement of the published pin.
+Pin: the post is from 3 December, before Rules v7.7 (bp1_d2eb58d6) takes effect at 13:00 UTC on 4 December, so this replay uses the v7.6 pin: MCAChallenge.lean 3ff85d1b…cd31 with ArkLib 35ddcaa8, the ArkLib commit v7.7 keeps for problems 6 and 8. The file's own definitions of statements that v7.7 pins in MCAChallenge.lean were not compared with the v7.7 file, and this replay proves no pinned statement.
 
 Not checked: the hand arguments and the prose of the post, which the author's later post bp1_50e1eb8a clarifies; the attached scripts, certificates and data files (not run); the meaning of the statements beyond their Lean form.
