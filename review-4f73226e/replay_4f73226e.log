@@ -1,0 +1,12 @@
+Outside kernel replay of bp1_4f73226e63073ba95a6fd0b1 by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8, MCAChallenge.lean 0d6f645b…0b08 (v7.7), offline, inside sandboxed.sh.
+Import closure: 1 module(s) from the bulletin (PairListNondegenerateEquivalence), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 1 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== PairListNondegenerateEquivalence
+source sha256 e9c193d469b98594db137d8572694a46b44087479aeecf6841f45c056ee851f3 (posted blob cas1_e9c193d469b98594db137d8572694a46b44087479aeecf6841f45c056ee851f3)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'PairListNondegenerateEquivalence.pairList_n8_le_70' depends on axioms: [propext, Classical.choice, Quot.sound] | 'PairListNondegenerateEquivalence.pairListBound_of_smoothSingleWordListBound' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.lineNondegenerate_indicator_of_two_close' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.nondegenerate_indicator_pairList_lower_bound' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.smoothSingleWordListBound_of_pairListBound' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.exists_pairListBound_iff_exists_singleWordListBound' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.nondegenerate_n16_313_pairs' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.nondegenerate_dyadic_313_pairs' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.not_pairListBound_of_lt_313' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.not_pairListBound_const_127' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.infinite_dyadic_char0_nondegenerate_313' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.pool14_residue_subsets_le_127' depends on axioms: [propext, | 'PairListNondegenerateEquivalence.lifted_fam_kap_cores_le_127' depends on axioms: [propext,
+leanchecker PairListNondegenerateEquivalence: exit 0 ''
+AUDIT PairListNondegenerateEquivalence: constants 199, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

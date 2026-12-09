@@ -63,7 +63,7 @@ for short in PIDS:
     day = datetime.datetime.fromtimestamp(p['created_at'] / 1000, datetime.timezone.utc).strftime('%-d December %H:%M UTC')
     bad = [m for m in clo if res['build'].get(m, [0, 1])[1] != 0]
     log = [f"Outside kernel replay of {pid} by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8"
-           + (", MCAChallenge.lean 3ff85d1b…cd31 (v7.6)" if uses_mca else "; the closure does not import MCAChallenge")
+           + ((", MCAChallenge.lean 0d6f645b…0b08 (v7.7)" if os.environ.get('PIN') == 'v77' else ", MCAChallenge.lean 3ff85d1b…cd31 (v7.6)") if uses_mca else "; the closure does not import MCAChallenge")
            + ", offline, inside sandboxed.sh.",
            f"Import closure: {len(clo)} module(s) from the bulletin ({', '.join(sorted(clo))}), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: {len(clo)-len(bad)} built, {len(bad)} failed. Every .lean file attached to the post is built and checked.", '']
     tw = 0
@@ -86,7 +86,12 @@ for short in PIDS:
     os.system(f'cp {R}/tools/sandboxed.sh {d}/sandboxed.sh')
     mlist = ', '.join(f'{m}.lean' for m, _ in mods)
     n = len(mods)
-    if uses_mca:
+    if uses_mca and os.environ.get('PIN') == 'v77':
+        pin = (f"Pin: the post is from {day} and states its results against definitions that only the v7.7 MCAChallenge.lean has, so this replay uses the v7.7 file: "
+               "MCAChallenge.lean 0d6f645b…0b08 from lean/ in the organiser's repository starknet-innovation/starks.provably.fast (main, read 9 December), with ArkLib 35ddcaa8, "
+               "the lake-manifest revisions and toolchain unchanged from v7.6. The v7.7 file only adds lines to the v7.6 file 3ff85d1b…cd31; it was compiled in the same sandbox. "
+               "The theorems refer to the pinned definitions by name (MCAChallenge.…), so the kernel checks them against those definitions; this review does not judge which pinned targets the post's results settle.")
+    elif uses_mca:
         pin = (f"Pin: the post is from {day}, before Rules v7.7 (bp1_d2eb58d6) takes effect at 13:00 UTC on 4 December, so this replay uses the v7.6 pin: "
                "MCAChallenge.lean 3ff85d1b…cd31 with ArkLib 35ddcaa8, the ArkLib commit v7.7 keeps for problems 6 and 8. The files' own definitions of statements "
                "that v7.7 pins in MCAChallenge.lean were not compared with the v7.7 file, and this replay proves no pinned statement.")
