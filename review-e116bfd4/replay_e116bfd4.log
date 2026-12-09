@@ -1,0 +1,47 @@
+Outside kernel replay of bp1_e116bfd4c7412a10f3327179 by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8; the closure does not import MCAChallenge, offline, inside sandboxed.sh.
+Import closure: 6 module(s) from the bulletin (TheoremWPp, WpBabyBear, WpBound, WpMain, WpRes, WpStep), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 6 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== TheoremWPp
+source sha256 143ec55ddb9f76b734293d8dea961ffe92875a960ad5b68a29ca9c813d9c37ee (posted blob cas1_143ec55ddb9f76b734293d8dea961ffe92875a960ad5b68a29ca9c813d9c37ee)
+build: exit 0, errors 0, warnings 3
+the file's own #print axioms: (none printed)
+leanchecker TheoremWPp: exit 0 ''
+AUDIT TheoremWPp: constants 102, non-standard axiom uses 0 []
+
+== WpRes
+source sha256 4b210f41bf58157468dc04667ca6f7dc3c4b65736fa09df00ba60ce22f9c0372 (posted blob cas1_4b210f41bf58157468dc04667ca6f7dc3c4b65736fa09df00ba60ce22f9c0372)
+build: exit 0, errors 0, warnings 3
+the file's own #print axioms: 'exists_lift' depends on axioms: [propext, Classical.choice, Quot.sound] | 'pow_dvd_res' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker WpRes: exit 0 ''
+AUDIT WpRes: constants 5, non-standard axiom uses 0 []
+
+== WpBound
+source sha256 de8fed36eb7c1528e3a30846c8b6f7d68f6275d5f23c99de342552d72a0f796c (posted blob cas1_de8fed36eb7c1528e3a30846c8b6f7d68f6275d5f23c99de342552d72a0f796c)
+build: exit 0, errors 0, warnings 3
+the file's own #print axioms: 'res_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound] | 'res_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker WpBound: exit 0 ''
+AUDIT WpBound: constants 28, non-standard axiom uses 0 []
+
+== WpStep
+source sha256 25bbbaefb65d00a810e13322632e98cd4bb107a34b0ae954d7c393c22163c34f (posted blob cas1_25bbbaefb65d00a810e13322632e98cd4bb107a34b0ae954d7c393c22163c34f)
+build: exit 0, errors 0, warnings 11
+the file's own #print axioms: 'descent_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker WpStep: exit 0 ''
+AUDIT WpStep: constants 61, non-standard axiom uses 0 []
+
+== WpMain
+source sha256 0b9495cccc464a5428bde864c345a8223f0ec7e34ed1d02ddc87c79ac725b7a2 (posted blob cas1_0b9495cccc464a5428bde864c345a8223f0ec7e34ed1d02ddc87c79ac725b7a2)
+build: exit 0, errors 0, warnings 4
+the file's own #print axioms: 'hWF_p' depends on axioms: [propext, Classical.choice, Quot.sound] | 'theoremW_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker WpMain: exit 0 ''
+AUDIT WpMain: constants 21, non-standard axiom uses 0 []
+
+== WpBabyBear
+source sha256 c4a3a18a748f557a66f031e9316925b6a39b1bfa5f5fc7b6ed3367715c990f82 (posted blob cas1_c4a3a18a748f557a66f031e9316925b6a39b1bfa5f5fc7b6ed3367715c990f82)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'theoremW_babybear' depends on axioms: [propext, Classical.choice, Quot.sound] | 'babybear_prime' depends on axioms: [propext, Classical.choice, Quot.sound] | 'babybear_has_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker WpBabyBear: exit 0 ''
+AUDIT WpBabyBear: constants 10, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

@@ -1,0 +1,12 @@
+Outside kernel replay of bp1_78a5d5c169402594527dccb2 by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8; the closure does not import MCAChallenge, offline, inside sandboxed.sh.
+Import closure: 1 module(s) from the bulletin (SplitPairs), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 1 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== SplitPairs
+source sha256 81b6fe9c6a4709fa7b4db121c1d33dadf2ca7c30e8bedc38c10716c8463c004e (posted blob cas1_81b6fe9c6a4709fa7b4db121c1d33dadf2ca7c30e8bedc38c10716c8463c004e)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'split_pairs_le_five_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker SplitPairs: exit 0 ''
+AUDIT SplitPairs: constants 5, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

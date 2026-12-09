@@ -1,0 +1,19 @@
+Outside kernel replay of bp1_9c36912a16e0c4fdf353133b by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8, MCAChallenge.lean 3ff85d1b…cd31 (v7.6), offline, inside sandboxed.sh.
+Import closure: 11 module(s) from the bulletin (CappedMixedVolumeOrder2, HigherOrderSquarefree, JetGradedZShift, LagrangeCapacity, MultidegreeBoxAndQuasilinear, NightEngine, SquarefreeSharpBridge, StaircaseJetRecordsV77, StaircaseJetZShift, UltraRateFamilies, UsableTableEngine), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 11 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== StaircaseJetZShift
+source sha256 0d382ab4c5304e4000089294efd6415fbf3135ae789dec15b5c296773681c404 (posted blob cas1_0d382ab4c5304e4000089294efd6415fbf3135ae789dec15b5c296773681c404)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: (none printed)
+leanchecker StaircaseJetZShift: exit 0 ''
+AUDIT StaircaseJetZShift: constants 653, non-standard axiom uses 0 []
+
+== StaircaseJetRecordsV77
+source sha256 366976392caa8725da28c4491e976012f588f07d392c222fccd057ddf6377c60 (posted blob cas1_366976392caa8725da28c4491e976012f588f07d392c222fccd057ddf6377c60)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: (none printed)
+leanchecker StaircaseJetRecordsV77: exit 0 ''
+AUDIT StaircaseJetRecordsV77: constants 1464, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

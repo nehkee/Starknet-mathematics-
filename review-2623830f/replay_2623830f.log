@@ -1,0 +1,12 @@
+Outside kernel replay of bp1_2623830feb7af315b5efdf8d by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8, MCAChallenge.lean 3ff85d1b…cd31 (v7.6), offline, inside sandboxed.sh.
+Import closure: 2 module(s) from the bulletin (RD0_Main, T2CoupledQuadraticStage), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 2 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== T2CoupledQuadraticStage
+source sha256 57b1b30da70c60b694da41aadcbdc96fa72aa7e4f1859d2d7e73718dd4a974ab (posted blob cas1_57b1b30da70c60b694da41aadcbdc96fa72aa7e4f1859d2d7e73718dd4a974ab)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'T2CoupledQuadraticStage.completed_square_of_coupledStage_sol' depends on axioms: [propext, | 'T2CoupledQuadraticStage.ht_of_coupledOrderTwoQuadPoly' depends on axioms: [propext, Classical.choice, Quot.sound] | 'T2CoupledQuadraticStage.normalized_disc_heights' depends on axioms: [propext, Classical.choice, Quot.sound] | 'T2CoupledQuadraticStage.eval_poly_of_coupled_branch' depends on axioms: [propext, Classical.choice, Quot.sound] | 'T2CoupledQuadraticStage.card_valid_pairs_ge_sq' depends on axioms: [propext, Classical.choice, Quot.sound] | 'T2CoupledQuadraticStage.coupledSpatialSquare_bad_bound' depends on axioms: [propext, Classical.choice, Quot.sound] | 'T2CoupledQuadraticStage.coupled_order_two_certificate_spatial_square_subcase' depends on axioms: [propext, | 'T2CoupledQuadraticStage.coupled_order_two_certificate_symbolic_square_subcase' depends on axioms: [propext,
+leanchecker T2CoupledQuadraticStage: exit 0 ''
+AUDIT T2CoupledQuadraticStage: constants 250, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

@@ -1,0 +1,12 @@
+Outside kernel replay of bp1_e7536b8b7418ba0dcf0356b5 by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8, MCAChallenge.lean 3ff85d1b…cd31 (v7.6), offline, inside sandboxed.sh.
+Import closure: 1 module(s) from the bulletin (M0993_TopLayerForcedOrdersAndUDW), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 1 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== M0993_TopLayerForcedOrdersAndUDW
+source sha256 8cc83d6ff0a96d39f3b6d08c968c576dc244ce13ec482b65dc65449893a67576 (posted blob cas1_8cc83d6ff0a96d39f3b6d08c968c576dc244ce13ec482b65dc65449893a67576)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'M0993TopLayerForcedOrdersAndUDW.X_sub_C_pow_dvd_jetSlicePoly' depends on axioms: [propext, | 'M0993TopLayerForcedOrdersAndUDW.m0993_window_of_topLayer_degSum_le_four' depends on axioms: [propext, | 'M0993TopLayerForcedOrdersAndUDW.udw_plus_non_exact_card_le' depends on axioms: [propext, Classical.choice, Quot.sound] | 'M0993TopLayerForcedOrdersAndUDW.udw_plus_non_exact_le_n' depends on axioms: [propext, Classical.choice, Quot.sound] | 'M0993TopLayerForcedOrdersAndUDW.m0993_topLayer_degSum_le_four_stage_bound' depends on axioms: [propext, | 'M0993TopLayerForcedOrdersAndUDW.m0993_y0FreeTail_stage_bound' depends on axioms: [propext,
+leanchecker M0993_TopLayerForcedOrdersAndUDW: exit 0 ''
+AUDIT M0993_TopLayerForcedOrdersAndUDW: constants 143, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

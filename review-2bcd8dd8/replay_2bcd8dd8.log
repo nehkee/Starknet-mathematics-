@@ -1,0 +1,12 @@
+Outside kernel replay of bp1_2bcd8dd84fdb14714866158f by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8, MCAChallenge.lean 3ff85d1b…cd31 (v7.6), offline, inside sandboxed.sh.
+Import closure: 1 module(s) from the bulletin (T1LegendreClairautStage), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 1 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== T1LegendreClairautStage
+source sha256 3f02e66b80b175556bf5d0f6e9f6490b5c53408b1a1f83ef8c090a4fb44b5620 (posted blob cas1_3f02e66b80b175556bf5d0f6e9f6490b5c53408b1a1f83ef8c090a4fb44b5620)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'T1LegendreClairautStage.isContactInvariant_iff_isLegendreClairaut' depends on axioms: [propext, | 'T1LegendreClairautStage.legendreClairautPoly_mem_firstOrderSpace' depends on axioms: [propext, | 'T1LegendreClairautStage.derivative_differentialSpecialization_eq' depends on axioms: [propext, | 'T1LegendreClairautStage.badAffine_card_mul_pow_four_le' depends on axioms: [propext, Classical.choice, Quot.sound] | 'T1LegendreClairautStage.t1_certificate_contactInvariant_stage' depends on axioms: [propext, | 'T1LegendreClairautStage.t1_certificate_legendreClairaut_stage' depends on axioms: [propext, | 'T1LegendreClairautStage.m0993_certificate_legendreClairaut_stage' depends on axioms: [propext,
+leanchecker T1LegendreClairautStage: exit 0 ''
+AUDIT T1LegendreClairautStage: constants 125, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

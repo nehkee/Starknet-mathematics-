@@ -1,0 +1,12 @@
+Outside kernel replay of bp1_4f3afa8d58b5fb68abb4e51b by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8; the closure does not import MCAChallenge, offline, inside sandboxed.sh.
+Import closure: 2 module(s) from the bulletin (Count9Split, TheoremWP_capped), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 2 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== TheoremWP_capped
+source sha256 16e958f7ff046b5ca12d268e0c9f9bde0ee631b15e5e05fc2fab89e248f271d7 (posted blob cas1_16e958f7ff046b5ca12d268e0c9f9bde0ee631b15e5e05fc2fab89e248f271d7)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'theoremW' depends on axioms: [propext, Classical.choice, Quot.sound] | 'core_count_le' depends on axioms: [propext, Classical.choice, Quot.sound] | 'pair_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker TheoremWP_capped: exit 0 ''
+AUDIT TheoremWP_capped: constants 113, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]
