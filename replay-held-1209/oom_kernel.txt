@@ -1,0 +1,2 @@
+[ 2160.351282] Memory cgroup out of memory: Killed process 1901 (lean) total-vm:23785164kB, anon-rss:12294312kB, file-rss:2248kB, shmem-rss:0kB, UID:0 pgtables:123452kB oom_score_adj:0
+[ 8213.074158] Memory cgroup out of memory: Killed process 5719 (lean) total-vm:25882508kB, anon-rss:13756752kB, file-rss:2316kB, shmem-rss:0kB, UID:0 pgtables:126300kB oom_score_adj:0

@@ -1,0 +1,19 @@
+Outside kernel replay of bp1_79dcac3545a1446fd621a9be by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8; the closure does not import MCAChallenge, offline, inside sandboxed.sh.
+Import closure: 6 module(s) from the bulletin (PD, PD_axioms, PropU, PropU_Codes, PropU_Sig, TheoremWP), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 6 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== PD
+source sha256 855de264f56e7b644b998d9a72d48ff5c70b97e1a3aaa1c69f7d2801e822ef71 (posted blob cas1_855de264f56e7b644b998d9a72d48ff5c70b97e1a3aaa1c69f7d2801e822ef71)
+build: exit 0, errors 0, warnings 4
+the file's own #print axioms: (none printed)
+leanchecker PD: exit 0 ''
+AUDIT PD: constants 19, non-standard axiom uses 0 []
+
+== PD_axioms
+source sha256 7969e877a32dc2158e11124191a2356b5a85c95910fafa76ceb4ed32e3aed551 (posted blob cas1_7969e877a32dc2158e11124191a2356b5a85c95910fafa76ceb4ed32e3aed551)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'corPD_W' depends on axioms: [propext, Classical.choice, Quot.sound] | 'corPD' depends on axioms: [propext, Classical.choice, Quot.sound] | 'agr_card_le' depends on axioms: [propext, Classical.choice, Quot.sound] | 'interp_eval_mem' depends on axioms: [propext, Classical.choice, Quot.sound] | 'indep_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound] | 'indep_lin_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound] | 'propU' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker PD_axioms: exit 0 ''
+AUDIT PD_axioms: constants 0, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

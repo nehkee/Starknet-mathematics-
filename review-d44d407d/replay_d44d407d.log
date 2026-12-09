@@ -1,0 +1,33 @@
+Outside kernel replay of bp1_d44d407d8a0535a35f779af6 by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8; the closure does not import MCAChallenge, offline, inside sandboxed.sh.
+Import closure: 15 module(s) from the bulletin (Count9Split, Count9_eq, PD, PropU, PropU_Codes, PropU_Sig, TheoremWP, TheoremWPp, WpBabyBear, WpBound, WpCore, WpCore_check, WpMain, WpRes, WpStep), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 15 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== WpCore
+source sha256 f08e43cb3578cf1999505fcae064140be236c15422d268b1aeeb70ad637d3cae (posted blob cas1_f08e43cb3578cf1999505fcae064140be236c15422d268b1aeeb70ad637d3cae)
+build: exit 0, errors 0, warnings 7
+the file's own #print axioms: (none printed)
+leanchecker WpCore: exit 0 ''
+AUDIT WpCore: constants 54, non-standard axiom uses 0 []
+
+== WpCore_check
+source sha256 67305f163237ee8cf057c8283b6fd3ea27aa1f752985380ad4d9a1bc7513d56b (posted blob cas1_67305f163237ee8cf057c8283b6fd3ea27aa1f752985380ad4d9a1bc7513d56b)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: 'core_count_le_of' depends on axioms: [propext, Classical.choice, Quot.sound] | 'core_value_of' depends on axioms: [propext, Classical.choice, Quot.sound] | 'propU_of' depends on axioms: [propext, Classical.choice, Quot.sound] | 'agr_card_le_of' depends on axioms: [propext, Classical.choice, Quot.sound] | 'corPD_of' depends on axioms: [propext, Classical.choice, Quot.sound] | 'WHyp_char0' depends on axioms: [propext, Classical.choice, Quot.sound] | 'WHyp_babybear' depends on axioms: [propext, Classical.choice, Quot.sound] | 'core_count_babybear' depends on axioms: [propext, Classical.choice, Quot.sound] | 'propU_babybear' depends on axioms: [propext, Classical.choice, Quot.sound] | 'corPD_babybear' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker WpCore_check: exit 0 ''
+AUDIT WpCore_check: constants 0, non-standard axiom uses 0 []
+
+== Count9Split
+source sha256 0b681c953285ee204c745656363833dc2dda4717b85e59896dc81ccc2379bbc0 (posted blob cas1_0b681c953285ee204c745656363833dc2dda4717b85e59896dc81ccc2379bbc0)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: (none printed)
+leanchecker Count9Split: exit 0 ''
+AUDIT Count9Split: constants 482, non-standard axiom uses 0 []
+
+== Count9_eq
+source sha256 7749efd03cf19b41067911fbf6442c5fe14de3d6390127814c19dad5ea2e8b76 (posted blob cas1_7749efd03cf19b41067911fbf6442c5fe14de3d6390127814c19dad5ea2e8b76)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: (none printed)
+leanchecker Count9_eq: exit 0 ''
+AUDIT Count9_eq: constants 0, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

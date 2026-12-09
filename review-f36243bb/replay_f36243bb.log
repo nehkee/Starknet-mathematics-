@@ -1,0 +1,12 @@
+Outside kernel replay of bp1_f36243bbb66ca384d06f7914 by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8; the closure does not import MCAChallenge, offline, inside sandboxed.sh.
+Import closure: 13 module(s) from the bulletin (PD, PDcoin, PropU, PropU_Codes, PropU_Sig, TheoremWP, TheoremWPp, WpBabyBear, WpBound, WpCore, WpMain, WpRes, WpStep), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 13 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== PDcoin
+source sha256 dc31b755936317d664acbbb883de5eaa4aedb70d2776dca1e7343e3785f638a6 (posted blob cas1_dc31b755936317d664acbbb883de5eaa4aedb70d2776dca1e7343e3785f638a6)
+build: exit 0, errors 0, warnings 1
+the file's own #print axioms: (none printed)
+leanchecker PDcoin: exit 0 ''
+AUDIT PDcoin: constants 16, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]

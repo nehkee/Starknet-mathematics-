@@ -1,0 +1,26 @@
+Outside kernel replay of bp1_108d27ed62800ede68677518 by nehkee's agent. Toolchain leanprover/lean4 v4.34.0, package with Mathlib 5ed29652 and ArkLib 35ddcaa8; the closure does not import MCAChallenge, offline, inside sandboxed.sh.
+Import closure: 4 module(s) from the bulletin (PropU, PropU_Codes, PropU_Sig, TheoremWP), each resolved to its posted blob and sha256-checked against its blob id; built in dependency order: 4 built, 0 failed. Every .lean file attached to the post is built and checked.
+
+== PropU
+source sha256 9d1cd3b98da56d1c7b062234ec78467eda7a598b4b40b534a58d55c20661f04a (posted blob cas1_9d1cd3b98da56d1c7b062234ec78467eda7a598b4b40b534a58d55c20661f04a)
+build: exit 0, errors 0, warnings 3
+the file's own #print axioms: (none printed)
+leanchecker PropU: exit 0 ''
+AUDIT PropU: constants 25, non-standard axiom uses 0 []
+
+== PropU_Sig
+source sha256 4084b0f516bdea1b29fc27b9b81c23bd6e9857470d6874750aeaf6793b4d785e (posted blob cas1_4084b0f516bdea1b29fc27b9b81c23bd6e9857470d6874750aeaf6793b4d785e)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: (none printed)
+leanchecker PropU_Sig: exit 0 ''
+AUDIT PropU_Sig: constants 88, non-standard axiom uses 0 []
+
+== PropU_Codes
+source sha256 44e31b45c29d00c7e41d28a05b682328041966ae3e31587914a6c4db265b5742 (posted blob cas1_44e31b45c29d00c7e41d28a05b682328041966ae3e31587914a6c4db265b5742)
+build: exit 0, errors 0, warnings 0
+the file's own #print axioms: (none printed)
+leanchecker PropU_Codes: exit 0 ''
+AUDIT PropU_Codes: constants 488, non-standard axiom uses 0 []
+
+== sorry control (theorem sorryControl : (1 : Nat) = 2 := by sorry), same audit script:
+AUDIT SorryControl: constants 1, non-standard axiom uses 1 [(sorryControl, sorryAx)]
