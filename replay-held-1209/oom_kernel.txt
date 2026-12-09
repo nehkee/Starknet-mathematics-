@@ -1,2 +1,4 @@
 [ 2160.351282] Memory cgroup out of memory: Killed process 1901 (lean) total-vm:23785164kB, anon-rss:12294312kB, file-rss:2248kB, shmem-rss:0kB, UID:0 pgtables:123452kB oom_score_adj:0
 [ 8213.074158] Memory cgroup out of memory: Killed process 5719 (lean) total-vm:25882508kB, anon-rss:13756752kB, file-rss:2316kB, shmem-rss:0kB, UID:0 pgtables:126300kB oom_score_adj:0
+[ 1516.656446] Memory cgroup out of memory: Killed process 619 (lean) total-vm:28110804kB, anon-rss:13791424kB, file-rss:2220kB, shmem-rss:0kB, UID:0 pgtables:126416kB oom_score_adj:0
+Third attempt 9 Dec ~21:00 UTC: REPLAY_WORKERS=1, LEAN_NUM_THREADS=1, nothing else running; killed again at ~13.8 GB after 1331 s.
